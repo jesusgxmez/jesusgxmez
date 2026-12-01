@@ -21,8 +21,6 @@ con código limpio y arquitectura cuidadosa. Recién titulado en DAM,
 cursando un máster en Inteligencia Artificial y Big Data.*
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-jesusgxmez.tech-E0A458?style=for-the-badge&logo=safari&logoColor=black)](https://www.jesusgxmez.tech/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jesusgomezserrano-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jesusgomezserrano)
-[![Email](https://img.shields.io/badge/Email-jgomezserrano19@gmail.com-E0A458?style=for-the-badge&logo=gmail&logoColor=black)](mailto:jgomezserrano19@gmail.com)
 
 </div>
 
@@ -148,14 +146,8 @@ const developer = {
 
 ---
 
-## Contacto
-
 <div align="center">
 
-¿Tienes un proyecto, una idea o una posición abierta? Escríbeme y respondo.
-
-[![Email](https://img.shields.io/badge/jgomezserrano19@gmail.com-E0A458?style=for-the-badge&logo=gmail&logoColor=black)](mailto:jgomezserrano19@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jesusgomezserrano)
-[![Portfolio](https://img.shields.io/badge/jesusgxmez.tech-E0A458?style=for-the-badge&logo=safari&logoColor=black)](https://www.jesusgxmez.tech/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-jesusgxmez.tech-E0A458?style=for-the-badge&logo=safari&logoColor=black)](https://www.jesusgxmez.tech/)
 
 </div>
